@@ -1,0 +1,28 @@
+
+{% load static %}
+
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+{% include "header.html"  %}
+    <div class="card">
+        <h1>Welcome to My Random Page 😄</h1>
+        <p id="text">Click the button to see something random!</p>
+        <button onclick="changeText()">Click Me</button>
+    </div>
+{% include "footer.html"  %}
+    <script>
+        function changeText() {
+            const messages = [
+                "You are awesome! 🚀",
+                "Keep learning coding 💻",
+                "Today is your lucky day 🍀",
+                "Build something amazing 🔥",
+                "Never give up 💪"
+            ];
+
+            const randomIndex = Math.floor(Math.random() * messages.length);
+            document.getElementById("text").innerText = messages[randomIndex];
+        }
+    </script>
+
+</body>
+</html>

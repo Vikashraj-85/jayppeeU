@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Header</title>
+    <link rel="stylesheet" href="{% static 'css/header.css' %}">
+    <link rel="stylesheet" href="{% static 'css/footer.css' %}">
+    <link rel="stylesheet" href="{% static 'css/userform.css' %}">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">MyWebsite</div>
+    <nav>
+        <ul class="nav-links">
+            <li class="{% if request.path == '/api/' %} active {% endif %}"><a href="/">Home</a></li>
+            <li class="{% if request.path == '/api/extend1/' %} active {% endif %}"><a href="/extend1">About</a></li>
+            <li class="{% if request.path == '/api/extend2/' %} active {% endif %}"><a href="{% url 'vikku' %}">Services</a></li>
+            <li class="{% if request.path == '/api/userform' %} active {% endif %}"><a href="{% url 'form' %}">Contact</a></li>
+             <li class="{% if request.path == '/api/showData/' %} active {% endif %}"><a href="{% url 'showD' %}">Showdata</a></li>
+              
+        </ul>
+    </nav>
+</header> 
+
+</body>
+</html>

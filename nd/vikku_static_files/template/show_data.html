@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div style="margin: 20px;">
+    <form method="get">
+        <input type="text" name="username" placeholder="enter name for search">
+        <button type="submit"
+            style=" border: none; width: 100px; height: 30px; background-color: #ff5900; color: aliceblue; border-radius: 10px; padding: 5px 10px ; cursor:  pointer;">Search</button>
+    </form>
+</div>
+{% if sd %}
+<table border="1px" cellpadding="20">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>E-mail</th>
+        <th>Address</th>
+    </tr>
+    {% for s in sd %}
+    <tr>
+        <td><a href="/api/showStudentData/{{s.new_slug}}">{{s.name}}</a></td>
+        <td>{{s.age}}</td>
+        <td>{{s.email}}</td>
+        <td>{{s.add}}</td>
+
+    </tr>
+    {% endfor %}
+</table>
+    <!-- ---------------paginator------------------- -->
+    <div style="  height: 300px;">
+        <h2>Student List</h2>
+
+        {% if sd.has_previous %}
+        <a href="?page=1">First</a>
+        <a href="?page={{ sd.previous_page_number }}">Previous</a>
+        {% endif %}
+        <a href="?page=2">second</a>
+
+        {% if sd.has_next %}
+        <a href="?page={{ sd.next_page_number }}">Next</a>
+            <a href="?page={{ sd.paginator.num_pages }}">{{sd.paginator.num_pages}}</a>
+        
+            {% endif %}
+        <!-- {% for student in page_obj %} -->
+        <!-- <p>{{ student.name }}</p>
+        {% endfor %} -->
+        
+        
+
+            <!-- <span>Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span> -->
+
+            
+        
+    </div>
+    <!-- ---------end paginator--------------- -->
+{% else %}
+NO DATA FOUND
+{% endif %}
+
+{% endblock %}

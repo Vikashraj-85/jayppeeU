@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shows</title>
+</head>
+
+<body>
+    <h1>{{titile}}</h1>
+    <p>
+        {{des}}
+    </p>
+    <ol>
+        {% for item in course %}
+        <li>{{item}}</li>
+        {% endfor %}
+    </ol>
+
+    {% if numbers|length > 0 %}
+    {% for number in numbers %}
+    {% if number > 3 %}
+        <div>{{number}}</div>
+        {% endif %}
+        {% endfor %}
+    {% else %}
+    <div> no data found in list</div>
+    {% endif %}
+
+
+
+</body>
+
+</html>
