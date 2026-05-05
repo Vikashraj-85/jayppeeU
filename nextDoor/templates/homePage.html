@@ -1,0 +1,95 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Next Door - Find Rooms Nearby</title>
+    <link rel="stylesheet"  href=" {% static 'css/homepage.css' %}">
+   
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>Next Door</h2>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Rooms</a>
+        <a href="http://127.0.0.1:8000/home/login">Login</a>
+        <a href="#">Signup</a>
+    </div>
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div>
+        <h1>Find Rooms Near You 🏠</h1>
+        <p>For Students & Working Professionals</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Enter location...">
+            <button>Search</button> 
+        </div>
+    </div>
+</div>
+
+<!-- Rooms Section -->
+<div class="rooms">
+    <h2>Popular Rooms</h2>
+
+    <div class="room-container">
+
+        <!-- Room 1 -->
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-15056934" alt ="not found">
+            <div class="room-details">
+                <h3>Single Room</h3>
+                <p>Near Delhi University</p>
+                <p class="price">₹5000/month</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1560185007-" alt ="not found">
+            <div class="room-details">
+                <h3>Shared Room</h3>
+                <p>Near Metro Station</p>
+                <p class="price">₹3000/month</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="room-card">
+            <img src= " " alt ="not found">
+            <div class="room-details">
+                <h3>PG with Food</h3>
+                <p>Karol Bagh</p>
+                <p class="price">₹7000/month</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+         <!-- Room 4 -->
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fddf85"  alt ="not found">
+            <div class="room-details">
+                <h3>Single Room</h3>
+                <p>Near Delhi University</p>
+                <p class="price">₹5000/month</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!--map section-->
+
+<!-- Footer -->
+<div class="footer">
+    <p>© 2026 Next Door | Find Your Perfect Stay</p>
+</div>
+
+</body>
+</html>
